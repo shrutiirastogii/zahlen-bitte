@@ -5,6 +5,7 @@ import Ages from "./pages/Ages";
 import { useEffect, useState } from "react";
 import Header from "./components/Header";
 import Deaths from "./pages/Deaths";
+import Autobahn from "./pages/Auobahn";
 
 function getInitialTheme(): boolean {
   try {
@@ -44,6 +45,7 @@ export default function App() {
         <Route path="/embassies" element={<Embassies />} />
         <Route path="/ages" element={<Ages />} />
         <Route path="/deaths" element={<Deaths />} />
+        <Route path="/autobahn" element={<Autobahn />} />
         <Route
           path="*"
           element={

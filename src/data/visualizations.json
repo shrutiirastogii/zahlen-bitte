@@ -16,5 +16,11 @@
     "question": "How Germany dies, age by age?",
     "type": "View",
     "href": "/deaths"
+  },
+  {
+    "id": "autobahn",
+    "question": "Where is the Autobahn having a bad day?",
+    "type": "View",
+    "href": "/autobahn"
   }
 ]
